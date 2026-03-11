@@ -1,0 +1,30 @@
+# Secrets
+creds.env
+.env
+.env.*
+
+# Sensitive local data
+sources/
+logs/
+audit_log.jsonl
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
+*.spec

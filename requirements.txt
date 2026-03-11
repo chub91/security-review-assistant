@@ -1,0 +1,11 @@
+streamlit
+openai
+faiss-cpu
+numpy
+pandas
+pypdf
+python-docx
+sentence-transformers
+python-dotenv
+openpyxl
+bcrypt

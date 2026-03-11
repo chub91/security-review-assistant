@@ -1,0 +1,4 @@
+OPENAI_API_KEY=your_key_here
+APP_USERNAME=admin
+APP_PASSWORD=password123
+APP_ADMIN_USERNAME=admin
